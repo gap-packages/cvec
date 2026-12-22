@@ -35,7 +35,7 @@ we can store coset representatives by storing polynomials of degree less
 than <M>d</M>, where <M>d</M> is the degree of the finite field over its
 prime field.<P/>
 
-As of this writing, &GAP; has two implementation of finite field
+As of this writing, &GAP; has two implementations of finite field
 elements built into its kernel and library, the first of which stores 
 finite field elements by
 storing the discrete logarithm with respect to a primitive root of the
@@ -45,7 +45,7 @@ length <M>p^d</M> for doing efficient addition. This implementation
 thus is limited to fields with less than or equal to <M>65536</M> elements.
 The other implementation using polynomial arithmetic modulo the Conway
 polynomial is used for fields with more than <M>65536</M> elements.
-For prime fields of characteristic <M>p</M> with more than that elements, 
+For prime fields of characteristic <M>p</M> with more than that many elements, 
 there is an implementation using integers modulo <M>p</M>.
 
 </Section>
@@ -156,7 +156,7 @@ constant coefficients of the polynomials representing the first
 the second <C>Word</C> stores the coefficients of <M>x^1</M> and so 
 on until the <M>d</M>'th <C>Word</C>, which stores the coefficients
 of <M>x^{{d-1}}</M>. Unused entries behind the end of the actual vector
-data within the last <C>Word</C> has to be zero!.<P/>
+data within the last <C>Word</C> have to be zero!.<P/>
 
 The following example shows, how the <M>9</M> field elements
 <M>x^2+x+1</M>, <M>x^2+2x+2</M>, <M>x^2+3x+3</M>, <M>x^2+4x+4</M>, 

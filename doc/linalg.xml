@@ -32,7 +32,7 @@ Note further that the output of the &GAP; library operation
 <Ref Oper="SemiEchelonMat" BookName="Ref"/> is not compatible to this
 setup, because it contains a component <C>heads</C> that contains at 
 position <M>i</M>, if nonzero, the number of the row
-for that the pivot element is in column <M>i</M>.
+for which the pivot element is in column <M>i</M>.
 
 <ManSection>
 <Meth Name="EmptySemiEchelonBasis" Arg="v"/>
@@ -131,7 +131,7 @@ for that the pivot element is in column <M>i</M>.
     that <C>r.p * r.vectors</C> is the original matrix <A>m</A>.
     <P/>
     Currently the variants with <Q>P</Q> and <Q>T</Q> both present are not
-    implement because they will probably not be very useful.
+    implemented because they will probably not be very useful.
 </Description>
 </ManSection>
 
@@ -228,7 +228,7 @@ for that the pivot element is in column <M>i</M>.
     factors, the result is returned in a record with two components.
     The <C>poly</C> component contains the full characteristic polynomial.
     The <C>factors</C> component contains a list of not necessarily 
-    irreducibly factors the product of which is the characteristic polynomial.
+    irreducible factors the product of which is the characteristic polynomial.
     If an indeterminate number is given as second argument, the polynomials
     are written in that indeterminate, otherwise in the first indeterminate
     over the base field.
