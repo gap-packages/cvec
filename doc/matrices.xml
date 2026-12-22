@@ -60,7 +60,7 @@ a variety of methods is available:
 <Description>
     A new <C>cmat</C> is created with rows being in the <C>cvecclass</C>
     of the <C>cvec</C> <A>v</A>. All elements of the list <A>l</A> must 
-    be <C>cvec</C>s in the that same class. This is checked.
+    be <C>cvec</C>s in that same class. This is checked.
     Note that <A>l</A> may be the empty list.
 </Description>
 </ManSection>
@@ -213,11 +213,11 @@ Behaves exactly as expected.
 
 <ManSection>
 <Meth Name="ShallowCopy" Arg="m"/>
-<Returns> a new matrix containing the same rows than the <C>cmat</C> <A>m</A>
+<Returns> a new matrix containing the same rows as the <C>cmat</C> <A>m</A>
 </Returns>
 <Description>
     Behaves exactly as expected. Note that the rows of the result are the very
-    same &GAP; objects than the rows of the <C>cmat</C> <A>m</A>.
+    same &GAP; objects as the rows of the <C>cmat</C> <A>m</A>.
 </Description>
 </ManSection>
 
@@ -763,7 +763,7 @@ pre-greasing.
 <Returns>nothing</Returns>
 <Description>
     <A>m</A> must be a <C>cmat</C>. It is pregreased with level <A>l</A>.
-    Without the argument <A>l</A> a grease level depending of the field
+    Without the argument <A>l</A> a grease level depending on the field
     size is chosen automatically. Note that the matrix will need much more
     memory when pregreased.
 </Description>

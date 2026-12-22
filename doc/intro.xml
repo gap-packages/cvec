@@ -27,7 +27,7 @@ for arithmetic and other operations rather than table lookups, because
 modern microprocessor designs seem to support faster memory access in this
 way and memory access is the main limiting factor for computations over
 finite fields. This approach also allows for bigger finite fields with
-more than 256 elements. For a more detailed descriptions of this design see
+more than 256 elements. For a more detailed description of this design see
 Chapter <Ref Chap="datastrucs"/>.<P/>
 
 The main purpose of this implementation is to use it in
@@ -46,7 +46,7 @@ not even try to behave exactly like &GAP; lists. To the contrary, they
 disallow many operations that are possible for &GAP; lists for example
 changing their length or assigning arbitrary &GAP; objects to positions
 in the vector. The reason for this is that the chosen data structure
-does not allow to assign anything but elements of the one base field
+does not allow one to assign anything but elements of the one base field
 to positions in the vector and the option to change the representation
 <Q>on the fly</Q> is not desirable in most applications. On the other
 hand one can be relatively sure not to <Q>lose compression</Q> along 

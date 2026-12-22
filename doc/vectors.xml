@@ -249,7 +249,7 @@ scalars representing prime field elements via the isomorphism
 as the <M>p</M>-adic expansion of the coefficient list of the polynomial
 representing the scalar. Note that this usage of immediate integers
 differs from the standard list arithmetic in &GAP; because multiplication
-with the integer <M>n</M> not necessarily means the same than <M>n</M> times
+with the integer <M>n</M> does not necessarily mean the same as <M>n</M> times
 addition! Larger integers than immediate integers are not supported.
 </Subsection>
 
@@ -359,7 +359,7 @@ as <A>v</A>
 <ManSection>
 <Meth Name="ZeroVector" Arg="l, v" Label="cvec"/>
 <Returns>a mutable copy of the zero <C>cvec</C> over the same
-field than <A>v</A> but with length <A>l</A></Returns>
+field as <A>v</A> but with length <A>l</A></Returns>
 <Description>
 <A>v</A> must be a <C>cvec</C> and <A>l</A> a &GAP; integer.
 </Description>
@@ -370,7 +370,7 @@ field than <A>v</A> but with length <A>l</A></Returns>
 <Section>
 <Heading>Element access and slicing</Heading>
 
-<C>cvec</C>s behave to some extend like lists with respect to element access 
+<C>cvec</C>s behave to some extent like lists with respect to element access 
 and slicing. However, they allow only actions that can be implemented
 efficiently and that do not change their length. In addition there is a 
 highly optimised function to copy contiguous sections of <C>cvec</C>s
@@ -416,7 +416,7 @@ triggers a call to the <Ref Meth="ASS_LIST" Label="for vectors"/> operation.
 This is a method for (reading) slice access of vectors. <A>v</A> must
 be a <A>cvec</A> and <A>l</A> must be a range object or a list of positive 
 integers not greater than the length of <A>v</A>. In both cases the list
-of numbers must be contiguous list of valid positions in the vector.
+of numbers must be a contiguous list of valid positions in the vector.
 A new <C>cvec</C> over the same field as <A>v</A> and with the same
 length as <A>l</A> is created and returned. The finite field element at i
 positions <A>l</A> in <A>v</A> are copied into the new vector.<P/>
@@ -441,7 +441,7 @@ The field elements from positions <A>srcpos</A> to
 from <A>dstpos</A> in <A>dst</A>. Of course all positions must be within
 the vectors. <P/>
 
-Note that this functions is quite efficient, however, the ranges are
+Note that this function is quite efficient, however, the ranges are
 checked. If you want to avoid this, use <C>CVEC&uscore;SLICE</C> instead (with
 same calling convention), but do not complain later if crashes occur in
 case of illegal positions used.
@@ -591,7 +591,7 @@ base field. The result is a new <C>cvec</C>. A variable number of
 <Description>
     This is the inverse operation to <Ref Oper="NumberFFVector" 
         BookName="Ref"/>. Of course, the base field of the vector and its
-    length has to be specified, either by giving a <C>cvecclass</C> <A>cl</A>
+    length have to be specified, either by giving a <C>cvecclass</C> <A>cl</A>
     or the parameters <A>p</A>, <A>d</A>, and <A>l</A>. For both cases
     corresponding methods are available.
 </Description>
@@ -668,7 +668,7 @@ of length <A>hashlen</A>. The return value is a record with components
 <C>func</C> and <C>data</C> bound to <Ref
 Func="CVEC_HashFunctionForCVecs"/> and a list of length <M>2</M> to be
 given as a second argument to <Ref Func="CVEC_HashFunctionForCVecs"/>.
-This allows to use <C>cvec</C>s in the <Ref Oper="ChooseHashFunction"
+This allows one to use <C>cvec</C>s in the <Ref Oper="ChooseHashFunction"
 BookName="orb"/> framework.
 </Description>
 </ManSection>
