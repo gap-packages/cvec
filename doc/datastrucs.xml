@@ -28,7 +28,7 @@ Bigger finite fields are done by calculating in the polynomial ring
 <M>GF(p)[x]</M> in one indeterminate <M>x</M> modulo a certain irreducible
 polynomial. By convention, we use the so-called <Q>Conway polynomials</Q>
 (see
-<URL>http://www.math.rwth-aachen.de:8001/~Frank.Luebeck/data/ConwayPol/index.html</URL>) 
+<URL>https://www.math.rwth-aachen.de/~Frank.Luebeck/data/ConwayPol/index.html</URL>) 
 for this purpose, because they provide a standard way of embedding finite
 fields into their extension fields. Because Conway polynomials are monic, 
 we can store coset representatives by storing polynomials of degree less
